@@ -1,6 +1,6 @@
 # Introduction
 
-To learn more about what MU Plugins are, check out this page [More about MU Plugins](wiki/MU-Plugins).
+To learn more about what MU Plugins are, check out this page [More about MU Plugins](wiki/MU-Plugins). To get more information, check out the article in WordPress.org documentation (Must Use Plugins)[https://wordpress.org/support/article/must-use-plugins/].
 
 ##
 
