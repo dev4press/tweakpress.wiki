@@ -1,4 +1,4 @@
-* [Home](wiki/Home)
+* [Home](https://github.com/dev4press/wpmu-plugins/wiki/Home)
   * [About MU Plugins](https://github.com/dev4press/wpmu-plugins/wiki/About-MU-Plugins)
 * [Installation](https://github.com/dev4press/wpmu-plugins/wiki/Installation)
 * [Plugins](https://github.com/dev4press/wpmu-plugins/wiki/Plugins)
