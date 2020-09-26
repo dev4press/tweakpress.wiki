@@ -2,3 +2,4 @@
   * [About MU Plugins](wiki/About-MU-Plugins)
 * [Installation](wiki/Installation)
 * [Plugins](wiki/Plugins)
+  * [Dequeue WooCommerce Cart Fragments](wiki/Plugins:-Dequeue-WooCommerce-Cart-Fragments)  
