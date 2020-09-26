@@ -2,4 +2,6 @@
   * [About MU Plugins](wiki/About-MU-Plugins)
 * [Installation](wiki/Installation)
 * [Plugins](wiki/Plugins)
+  * [Embed jQuery](wiki/Plugins:-Embed-jQuery)  
+  * [Google Analytics](wiki/Plugins:-Google-Analytics)  
   * [Dequeue WooCommerce Cart Fragments](wiki/Plugins:-Dequeue-WooCommerce-Cart-Fragments)  
