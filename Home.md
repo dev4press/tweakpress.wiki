@@ -11,3 +11,7 @@ But, MU nowadays (should) refer to 'must use'. WordPress has three main director
 It is simple. Whatever PHP file you place in the `mu-plugins` directory, that file is loaded by WordPress **before** any of the normal plugins are loaded! You can add one or more files there, there is no limit. There is no real limit what these plugins can do, but the main idea was to create small code snippets and place them there for small tweaks and changes, without creating full plugins.
 
 Basically, MU Plugins is the proper way to tweak the WordPress, instead what is typically done: cram all sorts of things into the active theme `functions.php` file. Use of `functions.php` is one of the worst things done when it comes to adding custom code to WordPress, and the only code that should go there is the code that directly modifies the theme. If you have a child theme, put in `functions.php` only custom PHP code that modifies some aspects of the main theme, nothing else. Whatever else custom code you need, a few lines tweaks or whatever, it should go into the `mu-plugins` directory.
+
+# Dev4Press Must Use Plugins
+
+This repository is an attempt to bring MU plugins a bit closer to WordPress users, and show how can small, single-file plugins with no settings panels or interface can be used effectively to make changes to WordPress without resorting to putting every piece of custom code into theme `functions.php` file.
