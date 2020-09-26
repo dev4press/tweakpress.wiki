@@ -1,6 +1,6 @@
 # Introduction
 
-To learn more about what MU Plugins are, check out this page [More about MU Plugins](wiki/MU Plugins).
+To learn more about what MU Plugins are, check out this page [More about MU Plugins](wiki/MU-Plugins).
 
 ##
 
